@@ -23,8 +23,8 @@ We proposes a multi-view framework that combines multi-scale CNNs with cross-att
 - [Install](https://github.com/pengtao-oss/DyStaBind#install)
 - [Dataset](https://github.com/pengtao-oss/DyStaBind#Dataset)
 - [Train](https://github.com/pengtao-oss/DyStaBind#train)
-- [Static Cellular PRIs Detection](https://github.com/pengtao-oss/DyStaBind#Static Cellualr PRIs Detection)
-- [Dynamic Cellular PRIs Detection](https://github.com/pengtao-oss/DyStaBind#Dynamic Cellular PRIs Detection)
+- [StaticCellularPRIsDetection](https://github.com/pengtao-oss/DyStaBind#StaticCellualrPRIsDetection)
+- [DynamicCellularPRIsDetection](https://github.com/pengtao-oss/DyStaBind#DynamicCellularPRIsDetection)
 
 ## Install
 
@@ -44,13 +44,13 @@ pip install -r requirements.txt
 python ./main.py --data_file TITA_Hela --data_path ./dataset --model_save_path ./results/model --output_dir ./results/output --BERT_model_path ./BERT_Model --z_curve --icSHAPE --BERTEmbedding --train
 ```
 
-## Static Cellualr PRIs Detection
+## StaticCellualrPRIsDetection
 
 ```python
 python ./main.py --data_file TITA_Hela --data_path ./dataset --model_save_path ./results/model --output_dir ./results/staticPrediction --BERT_model_path ./BERT_Model --z_curve --icSHAPE --BERTEmbedding --validate
 ```
 
-## Dynamic Cellular PRIs Detection
+## DynamicCellularPRIsDetection
 
 ```python
 python ./main.py --data_file TITA_Hela --data_path ./dataset --model_save_path ./results/model --output_dir ./results/dynamicPrediction --BERT_model_path ./BERT_Model --z_curve --icSHAPE --BERTEmbedding --dynamic_validate
